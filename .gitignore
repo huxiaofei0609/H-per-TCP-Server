@@ -1,0 +1,31 @@
+# 编译出来的临时文件，不上传
+*.o
+*.a
+*.so
+*.exe
+*.out
+build/
+bin/
+obj/
+lib/
+*.log
+
+# CMake和Makefile缓存，不上传
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE配置文件，不上传
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 测试用的可执行文件，不上传
+perf
+echo_benchmark
+simple_echo_server
